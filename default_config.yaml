@@ -1,0 +1,18 @@
+# wechat-ui：PC 微信纯视觉消息网关（截图 OCR + 键鼠，无注入）
+enabled: true
+self_id: wechat-ui
+
+vision:
+  # 启动时不自动绑窗；登录后 POST /api/wechat-ui/reconnect
+  auto_connect: false
+  poll_interval: 1.5
+  window_title: 微信
+  # 聊天区相对窗口比例 [left, top, right, bottom]
+  # chat_roi: [0.28, 0.12, 0.98, 0.78]
+
+sender:
+  send_delay: 0.4
+  batch_size: 5
+
+monitor:
+  - 文件传输助手

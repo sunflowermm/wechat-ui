@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 虚拟环境 / 本地工具
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 运行日志与临时
+*.log
+logs/
+*.tmp
+.cache/
+
+# 本地密钥 / 标定产物（若有）
+*.pem
+*.key
+layout-*.json
+keys.json
+
+# 旧注入残留（禁止再进仓）
+vendor/wcf-dlls/
+**/sdk.dll
+**/spy.dll
+**/spy_debug.dll
